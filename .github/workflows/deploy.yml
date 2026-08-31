@@ -1,0 +1,32 @@
+name: Deploy 启蒙
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate cards (shadow rule)
+        run: |
+          python3 - << 'PY'
+          import json, pathlib
+          cards=list(pathlib.Path('data/cards').glob('*.json'))
+          assert len(cards)>=20, f"Expected >=20 cards, got {len(cards)}"
+          for c in cards:
+              data=json.loads(open(c, encoding='utf-8').read())
+              assert any('shadow' in p for p in data.get('paths',[])), f"{c} missing shadow"
+          print(f"Validated {len(cards)} cards")
+          PY
+      - name: Build site
+        run: |
+          mkdir -p dist
+          cp -r src/site/* dist/ 2>/dev/null || echo "no site"
+          cp -r data dist/data 2>/dev/null || true
+          cp README.md dist/ 2>/dev/null || true
+      - name: Deploy to Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist

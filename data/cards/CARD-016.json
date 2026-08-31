@@ -1,0 +1,54 @@
+{
+  "id": "CARD-016",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "无法专注，脑子很乱",
+  "situation_detail": "想专注，一会儿看手机一会儿想别的，脑子里像有很多窗口没关。",
+  "real_question": "无法专注是因为手机太诱人，还是因为你很久没给脑子一个只做一件事的时刻？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "孔子",
+      "figure_situation": "说敬",
+      "saying_human": "孔子说敬，一件事就是一件事。洗碗时只洗碗，敬就是专注。",
+      "reminder": "一件事就是一件事",
+      "shadow": "变苛刻，专注不了就自责，更乱",
+      "source_hint": "敬"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "马可·奥勒留",
+      "figure_situation": "说当下",
+      "saying_human": "专注不是控制念头，是回来。念头跑了，温柔地回来，一次又一次。",
+      "reminder": "跑了就回来",
+      "shadow": "变较劲，和念头打架，更累",
+      "source_hint": "沉思录"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "说正念",
+      "saying_human": "脑子乱是正常，试着给一个锚：呼吸。每次乱了回到呼吸，不评判。",
+      "reminder": "给一个锚，呼吸",
+      "shadow": "变形式，只做呼吸练习，该做的事不做",
+      "source_hint": "念住经"
+    },
+    {
+      "tradition": "存在主义",
+      "figure": "海德格尔",
+      "figure_situation": "说筹划",
+      "saying_human": "乱是因为你想同时活在很多个未来。选一个未来，此刻只为它活10分钟。",
+      "reminder": "此刻只为一个未来活10分钟",
+      "shadow": "变焦虑，只选一个未来，其他都怕错过",
+      "source_hint": "存在与时间"
+    }
+  ],
+  "next_step": "定10分钟，只做一件事，手机放另一个房间，乱了就回来，回来就是专注。",
+  "links": [
+    "CARD-014",
+    "CARD-015",
+    "CARD-017",
+    "CARD-018"
+  ],
+  "anti_soup_rule": "每灯必带影子"
+}

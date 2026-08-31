@@ -1,0 +1,54 @@
+{
+  "id": "CARD-008",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "一生气就控制不住，说完又后悔",
+  "situation_detail": "火一下就上来，话说得很难听，事后又后悔自责，下次还一样。",
+  "real_question": "生气是情绪的问题，还是你把情绪当成了你自己？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "孔子",
+      "figure_situation": "说克己",
+      "saying_human": "克己不是压住，是先慢三秒。君子不迁怒，先安住自己再说话。",
+      "reminder": "慢三秒，再开口",
+      "shadow": "变压抑，表面不气，心里积怨",
+      "source_hint": "论语"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "塞内卡",
+      "figure_situation": "写论愤怒",
+      "saying_human": "愤怒是暂时的疯狂。你不能控制第一下火，但能控制第二下是否浇油。",
+      "reminder": "第一下是本能，第二下是选择",
+      "shadow": "变冷漠，用理性压掉所有情绪",
+      "source_hint": "论愤怒"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "说嗔",
+      "saying_human": "生气时你抓住了一个受伤的我。试着说：我现在感到受伤，而不是我就是愤怒。",
+      "reminder": "我感到受伤，而不是我是愤怒",
+      "shadow": "变说教，用佛理压人，让对方更气",
+      "source_hint": "法句经"
+    },
+    {
+      "tradition": "存在主义",
+      "figure": "马丁·布伯",
+      "figure_situation": "说对话",
+      "saying_human": "生气时你把对方当成了它，赢了道理输了关系。试着把你想要的说出来，而不是指责。",
+      "reminder": "说想要的，而不是指责",
+      "shadow": "变讨好，不敢生气，关系变假",
+      "source_hint": "我与你"
+    }
+  ],
+  "next_step": "下次火上来，先离开现场30秒，回来只说一句：我刚才感到...我想要...",
+  "links": [
+    "CARD-006",
+    "CARD-007",
+    "CARD-009",
+    "CARD-010"
+  ],
+  "anti_soup_rule": "每灯必带影子"
+}

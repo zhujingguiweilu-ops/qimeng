@@ -1,0 +1,53 @@
+{
+  "id": "CARD-006",
+  "version": "0.1",
+  "folder": "启蒙",
+  "situation": "明明知道该做，却一直拖着",
+  "situation_detail": "待办就在眼前，越想越不动，刷手机收拾桌子就是不碰最重要的事，拖完又自责。",
+  "real_question": "拖延是因为懒，还是因为心里说如果做了没做好就证明我不行？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "孔子",
+      "figure_situation": "说欲速则不达",
+      "saying_human": "不要想写完论文，想先写三行。先动，再求好。",
+      "reminder": "小步是启动，不是完成",
+      "shadow": "只做小步，不敢碰难的部分，战术勤奋掩盖战略懒惰",
+      "source_hint": "论语"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "马可·奥勒留",
+      "figure_situation": "说情绪",
+      "saying_human": "你拖的是情绪不是事。那事让你感到无能羞耻，所以躲。先写下我怕什么。",
+      "reminder": "把怕写出来，再做5分钟",
+      "shadow": "过度分析情绪，分析半天没动，变成另一种拖延",
+      "source_hint": "沉思录"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "说无我",
+      "saying_human": "你把我和事绑死了，事没做好等于我不好。试着分开，事只是事。",
+      "reminder": "事只是事，做5分钟看看",
+      "shadow": "变无所谓，该负责的不负责",
+      "source_hint": "无我"
+    },
+    {
+      "tradition": "阿德勒",
+      "figure": "阿德勒",
+      "figure_situation": "说目的论",
+      "saying_human": "拖延是你的目的，为了不面对我可能不够好的结论。",
+      "reminder": "拖着就永远不用验证",
+      "shadow": "变自责，原来我在逃避，越自责越拖",
+      "source_hint": "目的论"
+    }
+  ],
+  "next_step": "定5分钟闹钟，只做最重要的事的最小开头，响了就可以停，往往停不下来。",
+  "links": [
+    "CARD-001",
+    "CARD-005",
+    "CARD-007"
+  ],
+  "anti_soup_rule": "每灯必带影子"
+}

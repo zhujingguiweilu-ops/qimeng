@@ -1,0 +1,55 @@
+{
+  "id": "CARD-005",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "很努力，却总觉得自己不够好",
+  "situation_detail": "很努力别人说不错，心里总说还不够，被夸觉得客套。",
+  "real_question": "不够好来自差距，还是心里那把尺子？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "曾子",
+      "figure_situation": "恕",
+      "saying_human": "对朋友宽容对自己苛刻，放大镜看自己错望远镜看别人好。",
+      "reminder": "也对自己宽一点",
+      "shadow": "放纵拿宽容当借口",
+      "source_hint": "论语"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "马可·奥勒留",
+      "figure_situation": "内心法庭",
+      "saying_human": "心里有严厉法庭，分开事实和审判：报告有2错 vs 我不行。",
+      "reminder": "事实可改审判不用听",
+      "shadow": "无所谓失去上进",
+      "source_hint": "沉思录"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "慈悲",
+      "saying_human": "抓着完美的我才觉得不够好，像对累的朋友说你已经不容易了。",
+      "reminder": "不是放纵是慈悲",
+      "shadow": "自我安慰不改变",
+      "source_hint": "慈心"
+    },
+    {
+      "tradition": "阿德勒",
+      "figure": "阿德勒",
+      "figure_situation": "课题分离",
+      "saying_human": "用别人尺子量自己，别人的看法是别人的课题。",
+      "reminder": "价值不是比较出来的",
+      "shadow": "不在乎听不进反馈",
+      "source_hint": "自卑与超越"
+    }
+  ],
+  "next_step": "写下不够好的事，分三栏：事实、别人说了什么、我审判说了什么，只看第一栏。",
+  "links": [
+    "CARD-003",
+    "CARD-004",
+    "CARD-006",
+    "CARD-007"
+  ],
+  "anti_soup_rule": "每灯必带影子",
+  "created": "2026"
+}

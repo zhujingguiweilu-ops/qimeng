@@ -1,0 +1,54 @@
+{
+  "id": "CARD-011",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "工作倦怠，提不起劲",
+  "situation_detail": "以前有热情，现在每天像完成任务，做完也没成就感，周日晚上就焦虑。",
+  "real_question": "倦怠是因为工作太多，还是因为你很久没问这份工作和你有什么关系？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "孔子",
+      "figure_situation": "说诚",
+      "saying_human": "倦怠时问：我今天做的哪件小事是对人的？把任务变回对人的事。",
+      "reminder": "把任务变回对人的事",
+      "shadow": "变鸡汤，强行找意义，掩盖真该换工作的信号",
+      "source_hint": "论语"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "马可·奥勒留",
+      "figure_situation": "说职责",
+      "saying_human": "你倦怠不是因为工作，是因为你一直在想‘这有什么用’。回到‘我此刻能做好什么’。",
+      "reminder": "回到此刻能做好什么",
+      "shadow": "变忍耐，该休息不休息，燃尽",
+      "source_hint": "沉思录"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "说无常与休息",
+      "saying_human": "倦怠是身体在说需要休息。不是懒，是燃料空了。先休息，再谈意义。",
+      "reminder": "先休息，再谈意义",
+      "shadow": "变逃避，用休息当借口，一直不面对",
+      "source_hint": "中道"
+    },
+    {
+      "tradition": "存在主义",
+      "figure": "加缪",
+      "figure_situation": "说西西弗",
+      "saying_human": "倦怠是诚实的信号，说明旧意义失效了。该重新选，为什么推这块石头。",
+      "reminder": "重新选为什么推",
+      "shadow": "变辞职冲动，以为换个地方就不倦怠",
+      "source_hint": "西西弗神话"
+    }
+  ],
+  "next_step": "今天只做一件让工作变回对人的小事：帮一个人，写一句感谢，或把一个东西做得更用心一点。",
+  "links": [
+    "CARD-009",
+    "CARD-010",
+    "CARD-012",
+    "CARD-013"
+  ],
+  "anti_soup_rule": "每灯必带影子"
+}

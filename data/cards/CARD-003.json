@@ -1,0 +1,55 @@
+{
+  "id": "CARD-003",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "做选择，怕选错",
+  "situation_detail": "两条路都不错又都不确定，怕后悔于是拖着不选。",
+  "real_question": "痛苦来自后果，还是来自想做永远不后悔的完美选择？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "中庸",
+      "figure_situation": "说诚",
+      "saying_human": "不在对错，在选前是否尽心了解，选后是否尽心负责。",
+      "reminder": "尽心错了也能长",
+      "shadow": "死撑不敢掉头",
+      "source_hint": "中庸"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "爱比克泰德",
+      "figure_situation": "分可控",
+      "saying_human": "能控的是准备和用心，不能控的是结果。",
+      "reminder": "选错是世界的事",
+      "shadow": "冷漠不复盘",
+      "source_hint": "手册"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "缘起无常",
+      "saying_human": "没有固定不变的我在选，想抓住确定答案才痛苦。",
+      "reminder": "练习放下确定性",
+      "shadow": "随便选宿命论",
+      "source_hint": "缘起"
+    },
+    {
+      "tradition": "存在主义",
+      "figure": "克尔凯郭尔",
+      "figure_situation": "自由眩晕",
+      "saying_human": "焦虑是自由的眩晕，你怕选错证明你是自由的，只能一跳。",
+      "reminder": "跳了才成为你",
+      "shadow": "冲动不调研",
+      "source_hint": "恐惧与颤栗"
+    }
+  ],
+  "next_step": "两栏各写最坏3最好1，最后写：若选它我愿为什么负责？",
+  "links": [
+    "CARD-001",
+    "CARD-002",
+    "CARD-004",
+    "CARD-005"
+  ],
+  "anti_soup_rule": "每灯必带影子",
+  "created": "2026"
+}

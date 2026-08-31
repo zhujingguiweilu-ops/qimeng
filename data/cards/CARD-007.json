@@ -1,0 +1,54 @@
+{
+  "id": "CARD-007",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "对未来没方向，很迷茫",
+  "situation_detail": "别人好像都有目标，只有我不知道去哪，越想找到方向越焦虑。",
+  "real_question": "迷茫是因为没有路，还是因为想在出发前就看到整条路？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "孔子",
+      "figure_situation": "说三十而立",
+      "saying_human": "三十而立不是知道方向，是能立住自己。先立一件事，路会从脚下长出来。",
+      "reminder": "先立住一件事",
+      "shadow": "埋头走到死胡同，不抬头看",
+      "source_hint": "论语"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "马可·奥勒留",
+      "figure_situation": "说只看下一步",
+      "saying_human": "你不需要看到未来，只需要看到下一步。方向是在走中校正的。",
+      "reminder": "像水手看星星不是看岸",
+      "shadow": "只看下一步，失去大方向，变漂流",
+      "source_hint": "沉思录"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "说无常",
+      "saying_human": "迷茫因想抓住固定未来，但未来本无常。练习在不确定中还能动。",
+      "reminder": "在不确定中还能动",
+      "shadow": "拿无常当借口，不做选择",
+      "source_hint": "无常"
+    },
+    {
+      "tradition": "存在主义",
+      "figure": "萨特",
+      "figure_situation": "说被抛",
+      "saying_human": "方向不是找到的，是你选的。你选了，方向才有。",
+      "reminder": "今天什么事让我一点点活着？",
+      "shadow": "压力巨大，一切都要自己负责，存在焦虑",
+      "source_hint": "存在与虚无"
+    }
+  ],
+  "next_step": "写下：未来一年如果只能做好一件事让我觉得没白过，是哪件？不用是大事。",
+  "links": [
+    "CARD-005",
+    "CARD-006",
+    "CARD-008",
+    "CARD-009"
+  ],
+  "anti_soup_rule": "每灯必带影子"
+}

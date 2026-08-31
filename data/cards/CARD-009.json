@@ -1,0 +1,54 @@
+{
+  "id": "CARD-009",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "不敢拒绝，怕被讨厌",
+  "situation_detail": "别人一开口就说好，说完又累又怨，想拒绝又怕对方不高兴，觉得自己自私。",
+  "real_question": "不敢拒绝是因为善良，还是因为你把价值建立在被喜欢上？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "孔子",
+      "figure_situation": "说恕与义",
+      "saying_human": "恕不是无底线，义是该拒绝时拒绝。孔子也拒绝过。善良要有分寸。",
+      "reminder": "善良要有分寸",
+      "shadow": "变强硬，从不敢拒绝到处处拒绝",
+      "source_hint": "论语"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "爱比克泰德",
+      "figure_situation": "说界限",
+      "saying_human": "你的时间是你的。你说不是对事说不，是对自己说是。",
+      "reminder": "说不就是对自己说是",
+      "shadow": "变自我，只顾自己，不顾关系",
+      "source_hint": "手册"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "说慈悲与智慧",
+      "saying_human": "慈悲不是满足所有人，是不以伤害自己为代价去帮。没有智慧的慈悲是讨好。",
+      "reminder": "不以伤害自己为代价",
+      "shadow": "用慈悲包装冷漠，其实是不敢面对冲突",
+      "source_hint": "慈悲经"
+    },
+    {
+      "tradition": "阿德勒",
+      "figure": "阿德勒",
+      "figure_situation": "说课题分离",
+      "saying_human": "被讨厌的课题是别人的，你是否尽力的课题是你的。你无法让所有人喜欢你。",
+      "reminder": "课题分离，被讨厌是别人的课题",
+      "shadow": "变不在乎，用课题分离逃避责任",
+      "source_hint": "被讨厌的勇气"
+    }
+  ],
+  "next_step": "今天练习一次小小的拒绝：用‘这次不行，下次可以’代替‘好’。",
+  "links": [
+    "CARD-007",
+    "CARD-008",
+    "CARD-010",
+    "CARD-011"
+  ],
+  "anti_soup_rule": "每灯必带影子"
+}

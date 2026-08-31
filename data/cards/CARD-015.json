@@ -1,0 +1,54 @@
+{
+  "id": "CARD-015",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "想改变，但动不了",
+  "situation_detail": "知道该改变，书也看了，道理都懂，就是动不了，像被粘在原地。",
+  "real_question": "动不了是因为意志力不够，还是因为你想一次就变成另一个人？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "孔子",
+      "figure_situation": "说习",
+      "saying_human": "孔子说学而时习，改变不是想出来的，是习出来的。先习一个最小的。",
+      "reminder": "习出来的",
+      "shadow": "变机械重复，不思考为什么习",
+      "source_hint": "论语"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "马可·奥勒留",
+      "figure_situation": "说行动",
+      "saying_human": "你动不了是因为想等准备好。准备好是动的结果，不是前提。先动5分钟。",
+      "reminder": "动是准备好的结果",
+      "shadow": "变蛮干，不准备就冲，撞墙",
+      "source_hint": "沉思录"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "说因缘",
+      "saying_human": "动不了是因缘没聚。问：我需要什么缘？一个人？一个环境？去找一个缘。",
+      "reminder": "去找一个缘",
+      "shadow": "变等缘，什么都等缘，不主动",
+      "source_hint": "缘起"
+    },
+    {
+      "tradition": "阿德勒",
+      "figure": "阿德勒",
+      "figure_situation": "说目的",
+      "saying_human": "动不了是有好处的，不改变就不用面对失败。看到这个好处，你就自由了。",
+      "reminder": "看到不动的好处",
+      "shadow": "变自责，原来我在逃避，更动不了",
+      "source_hint": "目的论"
+    }
+  ],
+  "next_step": "不要想改变，只找一个缘：约一个人，或换一个地方做那件事，动一个缘就动了。",
+  "links": [
+    "CARD-013",
+    "CARD-014",
+    "CARD-016",
+    "CARD-017"
+  ],
+  "anti_soup_rule": "每灯必带影子"
+}

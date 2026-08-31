@@ -1,0 +1,54 @@
+{
+  "id": "CARD-013",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "分手/失去，很难走出来",
+  "situation_detail": "人已经走了，心还在原地，反复想如果当初...晚上特别难受，觉得一部分自己也没了。",
+  "real_question": "走不出来是因为爱得太深，还是因为你把一部分自己放在了那个人/那件事上？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "孔子",
+      "figure_situation": "说丧",
+      "saying_human": "孔子说丧要尽哀。允许自己难过，不赶自己快好。哀尽了，才会生新。",
+      "reminder": "允许难过，不赶自己",
+      "shadow": "变沉溺，一直在哀里，不出来",
+      "source_hint": "论语"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "马可·奥勒留",
+      "figure_situation": "说无常",
+      "saying_human": "失去提醒你曾拥有。感谢曾拥有，而不是只恨失去。",
+      "reminder": "感谢曾拥有",
+      "shadow": "变理性压抑，不允许自己痛",
+      "source_hint": "沉思录"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "说无常与缘起",
+      "saying_human": "聚散是缘起，不是你的错。允许缘散，抱抱那个空了的地方。",
+      "reminder": "允许缘散",
+      "shadow": "变宿命，什么都是缘，不去挽回该挽回的",
+      "source_hint": "无常"
+    },
+    {
+      "tradition": "存在主义",
+      "figure": "加缪",
+      "figure_situation": "说哀伤",
+      "saying_human": "失去后你会发现，你比以为的更能承受。哀伤是爱的另一面，带着它继续活。",
+      "reminder": "带着爱继续活",
+      "shadow": "变美化痛苦，觉得痛才是深情，不愿好起来",
+      "source_hint": "鼠疫"
+    }
+  ],
+  "next_step": "今晚写一封不寄出的信：感谢三件事，难过三件事，然后对自己说：我带着这些继续走。",
+  "links": [
+    "CARD-011",
+    "CARD-012",
+    "CARD-014",
+    "CARD-015"
+  ],
+  "anti_soup_rule": "每灯必带影子"
+}

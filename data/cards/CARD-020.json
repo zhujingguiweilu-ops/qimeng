@@ -1,0 +1,52 @@
+{
+  "id": "CARD-020",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "总想得到认可，活在别人眼里",
+  "situation_detail": "做一件事先想别人怎么看，别人一点评价就上下起伏，很累但停不下来。",
+  "real_question": "想被认可，是因为需要爱，还是因为你把自我价值外包给了别人的眼光？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "孔子",
+      "figure_situation": "说三愧",
+      "saying_human": "孔子说仰不愧天，俯不愧人，内不愧心。先问：我愧不愧自己的心？",
+      "reminder": "先问愧不愧自己的心",
+      "shadow": "变自我感动，用不愧心当借口不听反馈",
+      "source_hint": "孟子"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "爱比克泰德",
+      "figure_situation": "说名声",
+      "saying_human": "别人的评价是别人的事，你的品格是你的事。名声是影子，品格是树。",
+      "reminder": "名声是影子，品格是树",
+      "shadow": "变清高，看不起需要认可的自己，更分裂",
+      "source_hint": "手册"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "说我执",
+      "saying_human": "活在别人眼里是因为抓着一个需要被喜欢的我。试着松一点点。",
+      "reminder": "松一点点",
+      "shadow": "变压抑，假装不需要认可，实际更渴望",
+      "source_hint": "我执"
+    },
+    {
+      "tradition": "阿德勒",
+      "figure": "阿德勒",
+      "figure_situation": "说课题分离",
+      "saying_human": "认可的需求是正常的，但你的价值不由别人给。你给自己一个认可。",
+      "reminder": "你给自己一个认可",
+      "shadow": "变自恋，只给自己认可，听不进真话",
+      "source_hint": "被讨厌的勇气"
+    }
+  ],
+  "next_step": "今天做一件不发朋友圈的事，只做给自己，然后自己给自己点个赞。",
+  "links": [
+    "CARD-018",
+    "CARD-019"
+  ],
+  "anti_soup_rule": "每灯必带影子"
+}

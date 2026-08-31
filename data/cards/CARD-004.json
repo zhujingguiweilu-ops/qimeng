@@ -1,0 +1,55 @@
+{
+  "id": "CARD-004",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "孤独，身边有人却说不上话",
+  "situation_detail": "饭桌热闹心里隔玻璃，想说真话怕没人懂。",
+  "real_question": "孤独是没人陪，还是不敢把真实自己拿出来？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "孔子",
+      "figure_situation": "和而不同",
+      "saying_human": "一直在求同不敢求和，可以不一样但一起吃饭。",
+      "reminder": "和而不同",
+      "shadow": "讨好越和越孤独",
+      "source_hint": "论语"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "爱比克泰德",
+      "figure_situation": "回自己",
+      "saying_human": "不能要求别人懂你，先不背叛自己。",
+      "reminder": "独处不是孤独",
+      "shadow": "封闭用不需要包装渴望",
+      "source_hint": "手册"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "慈悲",
+      "saying_human": "抓着怕被评判的我，试着注意力挪到对方在受什么苦。",
+      "reminder": "从我被懂挪到对方苦",
+      "shadow": "老好人忘自己",
+      "source_hint": "慈悲"
+    },
+    {
+      "tradition": "存在主义",
+      "figure": "马丁·布伯",
+      "figure_situation": "我-你",
+      "saying_human": "热闹是把人当工具的我-它，需要我-你时刻。",
+      "reminder": "找一个我-你时刻",
+      "shadow": "清高把孤独当优越",
+      "source_hint": "我与你"
+    }
+  ],
+  "next_step": "选一个人说一句小真话：刚才那句我其实有点难过。",
+  "links": [
+    "CARD-002",
+    "CARD-003",
+    "CARD-005",
+    "CARD-006"
+  ],
+  "anti_soup_rule": "每灯必带影子",
+  "created": "2026"
+}

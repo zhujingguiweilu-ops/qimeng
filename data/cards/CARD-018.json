@@ -1,0 +1,54 @@
+{
+  "id": "CARD-018",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "觉得生活一成不变，没意思",
+  "situation_detail": "每天差不多，起床上班回家睡觉，周末也差不多，觉得生活像复制粘贴。",
+  "real_question": "没意思是因为生活真的没变化，还是因为你很久没用新的眼光看旧的生活？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "孔子",
+      "figure_situation": "说日日新",
+      "saying_human": "苟日新，日日新。每天做一件小小的新：换条路，换句话，换个问法。",
+      "reminder": "每天一件小小的新",
+      "shadow": "变追求刺激，喜新厌旧，丢掉该守的",
+      "source_hint": "大学"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "马可·奥勒留",
+      "figure_situation": "说视角",
+      "saying_human": "同样的生活，你可以用不同的眼光过。今天试着像第一次来这个城市那样看。",
+      "reminder": "像第一次来那样看",
+      "shadow": "变自我欺骗，生活真有问题却不改",
+      "source_hint": "沉思录"
+    },
+    {
+      "tradition": "道家",
+      "figure": "庄子",
+      "figure_situation": "说游",
+      "saying_human": "庄子说游，不是去远方，是心里有游。同一件事，用游戏的心做。",
+      "reminder": "用游戏的心做旧事",
+      "shadow": "变不负责，什么都游戏，该认真不认真",
+      "source_hint": "逍遥游"
+    },
+    {
+      "tradition": "存在主义",
+      "figure": "加缪",
+      "figure_situation": "说反抗",
+      "saying_human": "没意思时，主动创造一个小意思：学一个无用的东西，做一件无用的事。",
+      "reminder": "创造一个小意思",
+      "shadow": "变逃避，用小意思逃避大问题",
+      "source_hint": "西西弗"
+    }
+  ],
+  "next_step": "今天做一件无用但好玩的小事：学一句方言，画个小画，换条路回家。",
+  "links": [
+    "CARD-016",
+    "CARD-017",
+    "CARD-019",
+    "CARD-020"
+  ],
+  "anti_soup_rule": "每灯必带影子"
+}

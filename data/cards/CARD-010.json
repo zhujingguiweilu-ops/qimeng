@@ -1,0 +1,54 @@
+{
+  "id": "CARD-010",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "跟父母/最亲的人说不上话",
+  "situation_detail": "一回家就吵或沉默，想亲近又说不到一块，觉得他们不理解你，你也不理解他们。",
+  "real_question": "说不上话是因为观点不同，还是因为你们都在等对方先改变？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "孔子",
+      "figure_situation": "说孝与敬",
+      "saying_human": "孝不是顺，是敬。敬就是把对方当一个完整的人听，而不只是当父母。",
+      "reminder": "把父母当完整的人听",
+      "shadow": "变愚孝，压抑自己去顺，越顺越怨",
+      "source_hint": "论语"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "马可·奥勒留",
+      "figure_situation": "说接受",
+      "saying_human": "你不能改变他们，只能改变你带什么回家。带一个平静的你回家。",
+      "reminder": "带一个平静的你回家",
+      "shadow": "变冷漠，用接受当借口，不再尝试连接",
+      "source_hint": "沉思录"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "说缘起",
+      "saying_human": "你们互相是缘起的镜子。你看到的固执，可能是你也固执。先软一点点。",
+      "reminder": "先软一点点，关系就会动",
+      "shadow": "变自责，什么都怪自己，不敢表达真实需要",
+      "source_hint": "缘起"
+    },
+    {
+      "tradition": "存在主义",
+      "figure": "萨提亚",
+      "figure_situation": "说家庭沟通",
+      "saying_human": "说不上话常因都在说‘你应该’，试着说‘我感到…我需要…’，从指责变表达。",
+      "reminder": "从你应该变我感到我需要",
+      "shadow": "变心理学术语，满口感受需求，对方听不懂更烦",
+      "source_hint": "沟通模式"
+    }
+  ],
+  "next_step": "今天不讲道理，只问一句：你最近怎么样？然后听3分钟不打断。",
+  "links": [
+    "CARD-008",
+    "CARD-009",
+    "CARD-011",
+    "CARD-012"
+  ],
+  "anti_soup_rule": "每灯必带影子"
+}

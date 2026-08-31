@@ -1,0 +1,54 @@
+{
+  "id": "CARD-014",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "钱焦虑，总觉得不够",
+  "situation_detail": "有钱也焦虑，没钱更焦虑，总觉得不够安全，存了还想存，花了就后悔。",
+  "real_question": "钱的焦虑来自钱本身，还是来自你想用钱买到确定性？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "孔子",
+      "figure_situation": "说义利",
+      "saying_human": "孔子说君子喻于义，钱是工具，不是目的。问：钱要为什么服务？",
+      "reminder": "钱为什么服务",
+      "shadow": "变清高，看不起谈钱，实际更焦虑",
+      "source_hint": "论语"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "塞内卡",
+      "figure_situation": "说够用",
+      "saying_human": "你焦虑不是因为不够，是因为想要的没边。定一个够用的数，够用就是富。",
+      "reminder": "定一个够用的数",
+      "shadow": "变抠门，该花的钱不敢花，生活变苦",
+      "source_hint": "论幸福"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "说贪",
+      "saying_human": "钱焦虑是抓取，想用钱抓住安全。安全不是抓住的，是活出来的。",
+      "reminder": "安全是活出来的",
+      "shadow": "变逃避，不理财，拿不抓安慰自己",
+      "source_hint": "贪"
+    },
+    {
+      "tradition": "存在主义",
+      "figure": "弗洛姆",
+      "figure_situation": "说拥有与存在",
+      "saying_human": "你焦虑是因为用拥有定义存在。有多少不等于你是谁。",
+      "reminder": "有多少不等于你是谁",
+      "shadow": "变空谈，谈存在不谈现实账单",
+      "source_hint": "占有还是存在"
+    }
+  ],
+  "next_step": "写下：够用的生活一个月要多少？写具体数，超过的就是多余的，多余的不用焦虑。",
+  "links": [
+    "CARD-012",
+    "CARD-013",
+    "CARD-015",
+    "CARD-016"
+  ],
+  "anti_soup_rule": "每灯必带影子"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "CARD-019",
+  "version": "1.0",
+  "folder": "启蒙",
+  "situation": "害怕死亡/健康焦虑，越想越怕",
+  "situation_detail": "身体一点不舒服就往最坏想，看到生老病死的消息就焦虑，晚上会突然怕。",
+  "real_question": "你怕的是死亡本身，还是怕还没好好活就死了？",
+  "paths": [
+    {
+      "tradition": "儒家",
+      "figure": "孔子",
+      "figure_situation": "说未知生焉知死",
+      "saying_human": "孔子说未知生焉知死。先问今天生得好不好，死亡的问题会轻一点。",
+      "reminder": "先问今天生得好不好",
+      "shadow": "变回避，不谈死亡，该准备的不准备",
+      "source_hint": "论语"
+    },
+    {
+      "tradition": "斯多葛",
+      "figure": "马可·奥勒留",
+      "figure_situation": "说向死而生",
+      "saying_human": "把死亡当顾问：假如只剩一年，你今天会做什么？然后去做。",
+      "reminder": "把死亡当顾问",
+      "shadow": "变焦虑，天天想只剩一年，更怕",
+      "source_hint": "沉思录"
+    },
+    {
+      "tradition": "佛教",
+      "figure": "佛陀",
+      "figure_situation": "说无常",
+      "saying_human": "怕是因为想抓住常，身体本无常。练习和无常待在一起，不抓。",
+      "reminder": "和无常待在一起",
+      "shadow": "变消极，既然无常，努力有什么用",
+      "source_hint": "无常"
+    },
+    {
+      "tradition": "存在主义",
+      "figure": "海德格尔",
+      "figure_situation": "说向死而生",
+      "saying_human": "死亡让你的人生变有限，有限才珍贵。正因会死，今天才值得认真。",
+      "reminder": "有限才珍贵",
+      "shadow": "变说教，用大道理压掉真实的怕",
+      "source_hint": "存在与时间"
+    }
+  ],
+  "next_step": "今晚写下：如果只剩一年，我想好好做的三件小事。选一件明天做10分钟。",
+  "links": [
+    "CARD-017",
+    "CARD-018",
+    "CARD-020"
+  ],
+  "anti_soup_rule": "每灯必带影子"
+}
